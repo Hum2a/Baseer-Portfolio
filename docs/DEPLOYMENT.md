@@ -48,7 +48,7 @@ DATABASE_URL=... ADMIN_PASSWORD=... BETTER_AUTH_SECRET=... npm run db:migrate
 DATABASE_URL=... ADMIN_PASSWORD=... npm run db:seed
 ```
 
-Migrations: `0000_init.sql`, `0001_better_auth.sql`, `0002_analytics.sql`.
+Migrations, in order: `0000_init.sql`, `0001_better_auth.sql`, `0002_analytics.sql`, `0003_cms_builder.sql`, `0004_rls_role_grant.sql`, `0005_visual_cms.sql`.
 
 After first seed, store `ADMIN_PASSWORD` in a password manager — re-running seed updates the credential hash from env.
 
