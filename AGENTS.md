@@ -41,7 +41,7 @@ Marketing CV / portfolio site for Baseer. Single-admin CMS (Better Auth email/pa
 apps/web          React + Vite SPA + Worker entry (only deployable)
 apps/api          Hono app library (schema, routes) — not deployed alone
 packages/shared   Shared Zod schemas / types
-docs/             ARCHITECTURE, RLS, DEPLOYMENT
+docs/             ARCHITECTURE, DEVELOPMENT, DEPLOYMENT, RLS, PACKAGING
 ```
 
 ## Environments
